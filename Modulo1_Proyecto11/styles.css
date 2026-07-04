@@ -1,0 +1,220 @@
+header{
+    width: 100%;
+
+}
+
+.linea{
+    background-color: #0a2ff1;
+    width: 100%;
+    height: 25pt;
+}
+
+nav{
+    width: auto;
+    height: auto;
+    display: flex;                  /* coloca logo y menú en fila */
+    align-items: center;            /* centra verticalmente */
+    padding: 10px 20px;             /* espacio interno */
+    background-color: white;
+   
+}
+
+nav img{
+    width: 6%;
+    height: auto;
+    padding: 5px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    list-style: none;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #04146c;                 /* azul */
+    font-family: 'Roboto Slab';
+    font-size: 18pt;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #0a2ff1;                 /* cambia a azul oscuro al pasar el mouse */
+}
+
+
+
+main{
+    background-color: white;
+    width: 95%;
+    margin: auto;
+}
+
+main h1{
+    font-family: 'Roboto Slab';
+    font-size: 72pt;
+    font-weight: bold;
+    color: #0a2ff1;
+}
+main p{
+    font-size: 26pt;
+    font-family: 'Roboto';
+    font-weight: 400;
+    color: #04146c;
+}
+
+
+.parte2 {
+    display: flex;
+    align-items: flex-end;      /* misma altura (alineación vertical) */
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 0;
+
+}
+
+.parte2 div {
+    width: 50%;
+
+}
+
+
+section h3{
+    font-family: 'Roboto Slab';
+    font-size: 34pt;
+    font-weight: bold;
+    color: #0a2ff1;
+}
+
+section h4 {
+    font-family: 'Roboto';
+    font-size: 18pt;
+    font: bold;
+    color: #04146c;
+    margin-bottom: 0;
+}
+
+section p {
+    font-family: 'Roboto';
+    font-size: 18pt;
+    font: 400;
+    color: #04146c;
+    margin-top: 0;
+}
+
+.parte2 img {
+    width: 50%;
+    height: auto;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    margin-right: 10px;
+    padding-right: 0;
+}
+
+footer{
+    background-color: #3958F1;
+    width: auto;
+    height: 60pt;
+    display: flex;
+    align-items: center;         /* centra verticalmente */
+    justify-content: flex-start; /* a la izquierda */
+    padding: 5px;
+    
+
+}
+
+#footer-logo{
+    width: 90pt;
+    padding-left: 50px;
+}
+
+.contactoFondo{
+    width: auto;
+    background-color: #f4f6fb;
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+.contacto {
+    max-width: 500px;
+    font-family: 'Roboto', sans-serif;
+    margin: auto;
+}
+
+/* TÍTULO */
+.contacto h2 {
+    font-family: 'Roboto Slab';
+    font-weight: bold;
+    font-size: 34pt;
+    color: #2c00cc;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+/* SUBTÍTULO */
+.subtitulo {
+    font-size: 18pt;
+    color: #04146c;
+    margin-bottom: 20px;
+}
+
+/* LABELS */
+label {
+    display: block;
+    font-weight: 700;
+    font-size: 18pt;
+    color: #04146c;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.obligatorio {
+    color: red;
+    font-weight: bold;
+}
+
+
+/* INPUTS Y TEXTAREA */
+input,
+textarea {
+    width: 100%;
+    border: 2px solid #2c00cc;
+    padding: 10px;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* BOTONES */
+.botones {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    font-family: 'Roboto Slab', serif;
+    font-weight: bold;
+    font-size: 18pt;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    color: white;
+}
+
+/* BOTÓN RESETEAR */
+.resetear {
+    background-color: #f98500;
+}
+
+/* BOTÓN ENVIAR */
+.enviar {
+    background-color: #2c00cc;
+}
+
